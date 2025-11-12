@@ -1,4 +1,4 @@
- # 🐂🐻 Bull or Bear - Crypto Wallet App
+ # 🐂🐻 Bull or Bear - Crypto Stats App
 
 A modern, feature-rich cryptocurrency tracking application built with Flutter. Track real-time crypto prices, view detailed charts, and manage your favorite coins with a beautiful Web3-inspired UI.
 
