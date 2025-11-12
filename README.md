@@ -28,7 +28,7 @@ A modern, feature-rich cryptocurrency tracking application built with Flutter. T
 
 ## 📥 Download APK
 
-
+https://github.com/kikidoesflutter/bullorbear/releases/download/bullorbear/app-release.apk
 
 ### Prerequisites
 
